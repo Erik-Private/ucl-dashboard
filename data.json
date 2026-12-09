@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-09T03:19:47Z",
+ "asof": "2026-12-09T20:04:14Z",
  "season": "2026",
  "teams": {
   "AEK": "PAE AEK",
@@ -935,14 +935,18 @@
    "t": "2026-12-09T17:45:00Z",
    "h": "BET",
    "a": "COM",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 0,
+   "as": 0
   },
   {
    "md": 6,
    "t": "2026-12-09T17:45:00Z",
    "h": "SBA",
    "a": "SHD",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 0,
+   "as": 3
   },
   {
    "md": 6,
