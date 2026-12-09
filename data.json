@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-08T17:45:44Z",
+ "asof": "2026-12-09T03:09:34Z",
  "season": "2026",
  "teams": {
   "AEK": "PAE AEK",
@@ -854,63 +854,81 @@
    "t": "2026-12-08T17:45:00Z",
    "h": "VIL",
    "a": "SAB",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 4,
+   "as": 2
   },
   {
    "md": 6,
    "t": "2026-12-08T17:45:00Z",
    "h": "VIK",
    "a": "FEY",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 3,
+   "as": 2
   },
   {
    "md": 6,
    "t": "2026-12-08T20:00:00Z",
    "h": "FCB",
    "a": "MCI",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 2,
+   "as": 1
   },
   {
    "md": 6,
    "t": "2026-12-08T20:00:00Z",
    "h": "AVL",
    "a": "PSG",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 1,
+   "as": 1
   },
   {
    "md": 6,
    "t": "2026-12-08T20:00:00Z",
    "h": "FCB",
    "a": "SLP",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 3,
+   "as": 5
   },
   {
    "md": 6,
    "t": "2026-12-08T20:00:00Z",
    "h": "NAP",
    "a": "BRU",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 2,
+   "as": 1
   },
   {
    "md": 6,
    "t": "2026-12-08T20:00:00Z",
    "h": "ROM",
    "a": "SPO",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 0,
+   "as": 0
   },
   {
    "md": 6,
    "t": "2026-12-08T20:00:00Z",
    "h": "MUN",
    "a": "RBL",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 1,
+   "as": 1
   },
   {
    "md": 6,
    "t": "2026-12-08T20:00:00Z",
    "h": "AEK",
    "a": "GAL",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 3,
+   "as": 3
   },
   {
    "md": 6,
