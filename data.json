@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-09T20:04:14Z",
+ "asof": "2026-12-10T07:18:41Z",
  "season": "2026",
  "teams": {
   "AEK": "PAE AEK",
@@ -953,48 +953,188 @@
    "t": "2026-12-09T20:00:00Z",
    "h": "ARS",
    "a": "RMA",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 2,
+   "as": 4
   },
   {
    "md": 6,
    "t": "2026-12-09T20:00:00Z",
    "h": "BVB",
    "a": "INT",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 2,
+   "as": 1
   },
   {
    "md": 6,
    "t": "2026-12-09T20:00:00Z",
    "h": "PSV",
    "a": "ATL",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 1,
+   "as": 1
   },
   {
    "md": 6,
    "t": "2026-12-09T20:00:00Z",
    "h": "LIV",
    "a": "FCP",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 1,
+   "as": 2
   },
   {
    "md": 6,
    "t": "2026-12-09T20:00:00Z",
    "h": "RCL",
    "a": "FK",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 4,
+   "as": 0
   },
   {
    "md": 6,
    "t": "2026-12-09T20:00:00Z",
    "h": "LIN",
    "a": "FEN",
-   "status": "scheduled"
+   "status": "final",
+   "hs": 2,
+   "as": 2
   },
   {
    "md": 6,
    "t": "2026-12-09T20:00:00Z",
    "h": "VFB",
    "a": "LIL",
+   "status": "final",
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "md": 7,
+   "t": "2027-01-19T17:45:00Z",
+   "h": "FK",
+   "a": "ATL",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-19T17:45:00Z",
+   "h": "GAL",
+   "a": "FEY",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-19T20:00:00Z",
+   "h": "RMA",
+   "a": "LIN",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-19T20:00:00Z",
+   "h": "INT",
+   "a": "LIV",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-19T20:00:00Z",
+   "h": "VFB",
+   "a": "BRU",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-19T20:00:00Z",
+   "h": "AVL",
+   "a": "BVB",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-19T20:00:00Z",
+   "h": "AEK",
+   "a": "ROM",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-19T20:00:00Z",
+   "h": "FCP",
+   "a": "SLP",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-19T20:00:00Z",
+   "h": "LIL",
+   "a": "SBA",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-20T17:45:00Z",
+   "h": "FEN",
+   "a": "VIL",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-20T17:45:00Z",
+   "h": "SAB",
+   "a": "NAP",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-20T20:00:00Z",
+   "h": "RCL",
+   "a": "MCI",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-20T20:00:00Z",
+   "h": "SPO",
+   "a": "FCB",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-20T20:00:00Z",
+   "h": "COM",
+   "a": "PSG",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-20T20:00:00Z",
+   "h": "BET",
+   "a": "ARS",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-20T20:00:00Z",
+   "h": "MUN",
+   "a": "FCB",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-20T20:00:00Z",
+   "h": "VIK",
+   "a": "PSV",
+   "status": "scheduled"
+  },
+  {
+   "md": 7,
+   "t": "2027-01-20T20:00:00Z",
+   "h": "RBL",
+   "a": "SHD",
    "status": "scheduled"
   }
  ]
